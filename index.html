@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Markdownly — Markdown Editor</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Markdownly</h1>
+    <p class="sub">A distraction-free markdown editor with live preview. No dependencies.</p>
+  </header>
+  <div class="bar">
+    <div class="tools">
+      <button data-md="heading" title="Heading">H</button>
+      <button data-md="bold" title="Bold"><b>B</b></button>
+      <button data-md="italic" title="Italic"><i>I</i></button>
+      <button data-md="code" title="Inline code">&lt;/&gt;</button>
+      <button data-md="link" title="Link">🔗</button>
+      <button data-md="list" title="List">≡</button>
+      <button data-md="quote" title="Quote">❝</button>
+    </div>
+    <div class="actions">
+      <span id="words" class="muted"></span>
+      <button class="btn ghost" id="download">Export HTML</button>
+      <button class="btn ghost" id="copy">Copy HTML</button>
+    </div>
+  </div>
+  <div class="panes">
+    <textarea id="input" spellcheck="false" placeholder="# Start writing…"></textarea>
+    <article id="preview" class="preview"></article>
+  </div>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
